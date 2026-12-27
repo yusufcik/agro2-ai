@@ -1,0 +1,12 @@
+name = "agro-doctor-api"
+main = "index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+RATE_LIMIT_MAX = "3"
+RATE_LIMIT_WINDOW_MIN = "10"
+CONTACT_EMAIL = "SIZNING-EMAIL@gmail.com"
+
+[observability]
+enabled = true
